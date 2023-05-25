@@ -29,4 +29,4 @@ Localization With 2 Drivers
 
 - [Config](https://github.com/dvlpr1996/php-localization/wiki/Config#configurations)
 - [Array](https://github.com/dvlpr1996/php-localization/wiki/Array-Usage)
-- [Json](https://github.com/dvlpr1996/php-localization/wiki)
+- [Json](https://github.com/dvlpr1996/php-localization/wiki/Json-Usage)
