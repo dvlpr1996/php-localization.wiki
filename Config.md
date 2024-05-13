@@ -1,12 +1,13 @@
- # Configurations
-
 ```php
-[
+$configs = [
     'driver' => 'array|json',
     'langDir' => __DIR__ . '/lang/',
     'defaultLang' => 'en',
     'fallBackLang' => 'fa'
 ]
+
+$localization = new Localization($configs);
+
 ```
 
 All settings that you can configure
