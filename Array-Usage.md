@@ -26,7 +26,7 @@ return [
 ```
 
 ```php
-use PhpLocalization\Localization;
+use dvlpr1996\PhpLocalization\Localization;
 
 $localization = new Localization([
     'driver' => 'array',
