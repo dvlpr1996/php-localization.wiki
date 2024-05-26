@@ -5,8 +5,8 @@ Localization with Json
 
 ```
  lang/
-     en.php
-     fa.php
+     en.json
+     fa.json
 ```
 
 All language files return an Associative Array:
